@@ -1,0 +1,33 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+
+# 本地授权信息（含 cookie / ctoken，绝不能提交）
+.iconfont-sync/
+auth.json
+
+# 环境变量（可能含 ICONFONT_USERNAME / ICONFONT_PASSWORD 等敏感配置）
+.env
+.env.*
+!.env.example
+
+# 日志
+*.log
+npm-debug.log*
+
+# TypeScript 增量编译缓存
+*.tsbuildinfo
+
+# 测试覆盖率报告
+coverage/
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+.claude
+.codex

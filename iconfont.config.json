@@ -1,0 +1,9 @@
+{
+  "projectId": "4625199",
+  "output": "src/assets/iconfont",
+  "typeName": "IconType",
+  "exclude": [
+    "demo_index.html",
+    "demo.css"
+  ]
+}

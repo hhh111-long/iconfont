@@ -1,0 +1,44 @@
+{
+  "name": "iconfont-sync",
+  "version": "0.1.0",
+  "description": "一条命令把 iconfont.cn 的图标库同步到本地项目，自动替换文件并生成 TS 类型",
+  "type": "module",
+  "bin": {
+    "iconfont-sync": "./dist/cli.js",
+    "icon": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node test/e2e.mjs",
+    "prepare": "tsup"
+  },
+  "keywords": [
+    "iconfont",
+    "icon",
+    "cli",
+    "sync"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^2.1.222",
+    "@clack/prompts": "^1.7.0",
+    "adm-zip": "^0.6.0",
+    "commander": "^15.0.0",
+    "picocolors": "^1.1.1",
+    "puppeteer-core": "^25.4.0"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "@types/node": "^26.1.2",
+    "tsup": "^8.5.1",
+    "typescript": "^7.0.2"
+  }
+}
