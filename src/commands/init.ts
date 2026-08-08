@@ -35,7 +35,7 @@ async function pickProjectId(): Promise<string | null> {
 }
 
 export async function runInit(): Promise<void> {
-  p.intro(pc.bgCyan(pc.black(' iconfont-sync init ')))
+  p.intro(pc.bgCyan(pc.black(' iconpilot init ')))
 
   const configPath = join(process.cwd(), CONFIG_FILENAME)
   if (existsSync(configPath)) {
@@ -82,7 +82,7 @@ export async function runInit(): Promise<void> {
   const auth = await loadAuth()
   p.outro(
     auth
-      ? `运行 ${pc.cyan('npx iconfont-sync')} 开始同步`
-      : `先运行 ${pc.cyan('npx iconfont-sync login')} 完成授权`,
+      ? `运行 ${pc.cyan('npx iconpilot/icon')} 开始同步`
+      : `先运行 ${pc.cyan('npx iconpilot/icon login')} 完成授权`,
   )
 }

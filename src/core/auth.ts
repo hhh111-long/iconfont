@@ -5,9 +5,9 @@ import type { AuthData } from '../types.js'
 
 /**
  * 授权信息存在用户目录而非项目里，跨项目复用且不会误提交进 git。
- * ICONFONT_SYNC_HOME 可改写位置，便于 CI 和自动化测试隔离。
+ * ICONPILOT_HOME 可改写位置，便于 CI 和自动化测试隔离。
  */
-export const AUTH_DIR = process.env.ICONFONT_SYNC_HOME ?? join(homedir(), '.iconfont-sync')
+export const AUTH_DIR = process.env.ICONPILOT_HOME ?? join(homedir(), '.iconpilot')
 export const AUTH_FILE = join(AUTH_DIR, 'auth.json')
 
 /** 浏览器配置目录。复用它，iconfont 的「记住我」才能跨次 login 生效 */

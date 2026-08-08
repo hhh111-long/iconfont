@@ -40,7 +40,7 @@ export async function loadConfig(cwd: string = process.cwd()): Promise<ResolvedC
   if (!configPath) {
     throw new CliError(
       `没有找到 ${CONFIG_FILENAME}`,
-      '运行 npx iconfont-sync init 生成配置文件',
+      '运行 npx icon init 或 icon init 生成配置文件',
     )
   }
 

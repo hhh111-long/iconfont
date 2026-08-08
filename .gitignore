@@ -5,8 +5,8 @@ node_modules/
 dist/
 
 # 本地授权信息（含 cookie / ctoken，绝不能提交）
-.iconfont-sync/
-auth.json
+.iconpilot/
+.iconpilot/auth.json
 
 # 环境变量（可能含 ICONFONT_USERNAME / ICONFONT_PASSWORD 等敏感配置）
 .env
@@ -31,3 +31,5 @@ Thumbs.db
 
 .claude
 .codex
+*.tar.gz
+*.tgz

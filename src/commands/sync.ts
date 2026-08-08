@@ -99,10 +99,10 @@ export async function runSync(options: SyncOptions = {}): Promise<void> {
 
   const auth = await loadAuth()
   if (!auth) {
-    throw new CliError('还没有授权', '先运行 npx iconfont-sync login')
+    throw new CliError('还没有授权', '先运行 npx icon login')
   }
 
-  p.intro(pc.bgCyan(pc.black(' iconfont-sync ')))
+  p.intro(pc.bgCyan(pc.black(' iconfont-fetch ')))
 
   const age = authAgeInDays(auth)
   if (age !== null && age > 60) {

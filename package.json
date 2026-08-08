@@ -1,14 +1,16 @@
 {
-  "name": "iconfont-sync",
-  "version": "0.1.0",
+  "name": "iconpilot",
+  "version": "1.1.0",
   "description": "一条命令把 iconfont.cn 的图标库同步到本地项目，自动替换文件并生成 TS 类型",
   "type": "module",
   "bin": {
-    "iconfont-sync": "./dist/cli.js",
+    "iconpilot": "./dist/cli.js",
     "icon": "./dist/cli.js"
   },
   "files": [
-    "dist"
+    "dist",
+    "docs/assets",
+    "README.md"
   ],
   "engines": {
     "node": ">=18"

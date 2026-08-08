@@ -2,7 +2,7 @@
 
 <img src="./docs/assets/banner.jpg" width="900">
 
-# iconfont-sync
+# iconpilot
 
 ### ✨ 让 iconfont 同步变成一次魔法操作
 
@@ -22,9 +22,9 @@ npx icon
 
 <br>
 
-<img src="https://img.shields.io/npm/v/iconfont-sync">
-<img src="https://img.shields.io/npm/dm/iconfont-sync">
-<img src="https://img.shields.io/github/license/your-name/iconfont-sync">
+<img src="https://img.shields.io/npm/v/iconpilot">
+<img src="https://img.shields.io/npm/dm/iconpilot">
+<img src="https://img.shields.io/github/license/your-name/iconpilot">
 
 </div>
 
@@ -80,7 +80,7 @@ npx icon
 ## 安装
 
 ```bash
-npm install -D iconfont-sync
+npm i iconpilot -g
 ```
 
 ## 第一次使用
@@ -235,7 +235,7 @@ iconfont/
 登录后：
 
 ```
-~/.iconfont-sync/auth.json
+~/.iconpilot/auth.json
 ```
 
 保存：
@@ -257,7 +257,7 @@ npx icon login
 
 ---
 
-# 🌙 Why iconfont-sync?
+# 🌙 Why iconpilot?
 
 传统方式：
 
@@ -324,7 +324,7 @@ docs/DESIGN.md
 
 ### 🌸 Keep your icons beautiful.
 
-Made with ❤️ by iconfont-sync
+Made with ❤️ by iconpilot
 
 </div>
 
